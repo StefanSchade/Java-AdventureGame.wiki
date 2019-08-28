@@ -1,0 +1,20 @@
+Welcome to the Java-AdventureGame wiki!
+
+Wiki
+* developer manual
+* clean code war stories
+* github collaboration details
+* tbd
+
+.An example table
+[options="header,footer"]
+|=======================
+|Col 1|Col 2      |Col 3
+|1    |Item 1     |a
+|2    |Item 2     |b
+|3    |Item 3     |c
+|6    |Three items|d
+|=======================
+
+
+
