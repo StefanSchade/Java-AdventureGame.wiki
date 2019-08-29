@@ -1,0 +1,7 @@
+Welcome to the Java-AdventureGame wiki!
+
+Wiki
+* developer manual
+* clean code war stories
+* github collaboration details
+* tbd
