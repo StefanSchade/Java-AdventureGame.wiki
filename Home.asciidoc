@@ -1,7 +1,23 @@
 == Wellcome to the "Java Adventure"-Wiki
 
 === Information for Developers
-* Help to get started can be find in the  <<DeveloperManual.adoc#section-a,Development Manaual>>.
+
+* <<DevMan.adoc#section-1,Development Manaual>>
+* <<DevMan.adoc#top,Development Manaual>>
+* <<SEU.adoc#,Software Develoment Environment>>
+* <<SEU.adoc#,Software Develoment Environment>>
+* <<DeveloperManual.adoc#section-a,Suggested Develompent Tools>>
+
+=== Information of Users
+
+* <<DeveloperManual.adoc#section-a,Development Manaual>>
+
+=== Information
+
+* <<DeveloperManual.adoc#section-a,Development Manaual>>
+
+
+
 * Help to get started can be find in the  <<DeveloperManual.adoc,Development Manaual>>.
 
 
