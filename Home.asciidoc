@@ -1,8 +1,11 @@
-Welcome to the Java-AdventureGame wiki!
+== Wellcome to the "Java Adventure"-Wiki
+
+=== Information for Developers
+* Help to get started can be find in the  <<DeveloperManual.adoc#section-a,Development Manaual>>.
+* Help to get started can be find in the  <<DeveloperManual.adoc,Development Manaual>>.
 
 
 
-* Refer to <<./DevMan/DevMan.asciidoc,Development Manual>> for more information.
 * bullet
   - bullet
   - bullet
