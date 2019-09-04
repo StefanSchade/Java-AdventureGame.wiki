@@ -2,9 +2,16 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="4bfe688f-4638-4d1b-b893-4ed9b44e254c" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/DevelopmentProcess/_DevProcess-Home.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/DevelopmentProcess/A_DevProcess-Home.asciidoc" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Home.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/Home.asciidoc" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/SampleImplementation/_Sampl-Impl-Home.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/SampleImplementation/A_Sampl-Impl-Home.asciidoc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevelopmentProcess/A_DevProcess-Home.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/DevelopmentProcess/A_DevProcess-Home.adoc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevelopmentProcess/DevEnv.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/DevelopmentProcess/DevEnv.adoc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DevelopmentProcess/DevMan.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/DevelopmentProcess/DevMan.adoc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Home.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/Home.adoc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SampleImplementation/A_Sampl-Impl-Home.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/SampleImplementation/A_Sampl-Impl-Home.adoc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SampleImplementation/CleanCode.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/SampleImplementation/CleanCode.adoc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SampleImplementation/DataStructures.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/SampleImplementation/DataStructures.adoc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SampleImplementation/DesignPatterns.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/SampleImplementation/DesignPatterns.adoc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SampleImplementation/JavaFeatures.asciidoc" beforeDir="false" afterPath="$PROJECT_DIR$/SampleImplementation/JavaFeatures.adoc" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
@@ -18,11 +25,11 @@
   <component name="FileEditorManager">
     <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
       <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/Home.asciidoc">
+        <entry file="file://$PROJECT_DIR$/Home.adoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
               <first_editor relative-caret-position="152">
-                <caret line="8" column="12" lean-forward="true" selection-start-line="8" selection-start-column="12" selection-end-line="8" selection-end-column="12" />
+                <caret line="8" column="12" selection-start-line="8" selection-start-column="12" selection-end-line="8" selection-end-column="12" />
               </first_editor>
               <second_editor />
             </state>
@@ -39,8 +46,8 @@
           </provider>
         </entry>
       </file>
-      <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/DevelopmentProcess/DevMan.asciidoc">
+      <file pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/DevelopmentProcess/DevMan.adoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
               <first_editor relative-caret-position="57">
@@ -52,7 +59,7 @@
         </entry>
       </file>
       <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/SampleImplementation/A_Sampl-Impl-Home.asciidoc">
+        <entry file="file://$PROJECT_DIR$/SampleImplementation/A_Sampl-Impl-Home.adoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
               <first_editor relative-caret-position="38">
@@ -63,8 +70,8 @@
           </provider>
         </entry>
       </file>
-      <file pinned="false" current-in-tab="true">
-        <entry file="file://$PROJECT_DIR$/SampleImplementation/CleanCode.asciidoc">
+      <file pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/SampleImplementation/CleanCode.adoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
               <first_editor relative-caret-position="115">
@@ -76,7 +83,7 @@
         </entry>
       </file>
       <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/SampleImplementation/DataStructures.asciidoc">
+        <entry file="file://$PROJECT_DIR$/SampleImplementation/DataStructures.adoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
               <first_editor />
@@ -86,7 +93,7 @@
         </entry>
       </file>
       <file pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/SampleImplementation/DesignPatterns.asciidoc">
+        <entry file="file://$PROJECT_DIR$/SampleImplementation/DesignPatterns.adoc">
           <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
             <state split_layout="SPLIT">
               <first_editor />
@@ -134,7 +141,7 @@
       </list>
     </option>
   </component>
-  <component name="ProjectFrameBounds" extendedState="1">
+  <component name="ProjectFrameBounds">
     <option name="x" value="2023" />
     <option name="y" value="66" />
     <option name="width" value="1646" />
@@ -217,7 +224,6 @@
   </component>
   <component name="ToolWindowManager">
     <frame x="2023" y="66" width="1646" height="853" extended-state="0" />
-    <editor active="true" />
     <layout>
       <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.30958387" />
       <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
@@ -248,7 +254,7 @@
   </component>
   <component name="editorHistoryManager">
     <entry file="file://$PROJECT_DIR$/DevMan/DevMan.asciidoc" />
-    <entry file="file://$PROJECT_DIR$/DevelopmentProcess/DevEnv.asciidoc">
+    <entry file="file://$PROJECT_DIR$/DevelopmentProcess/DevEnv.adoc">
       <provider editor-type-id="text-editor">
         <state relative-caret-position="228">
           <caret line="12" column="29" selection-start-line="12" selection-start-column="29" selection-end-line="12" selection-end-column="29" />
@@ -263,7 +269,7 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/DevelopmentProcess/A_DevProcess-Home.asciidoc">
+    <entry file="file://$PROJECT_DIR$/DevelopmentProcess/A_DevProcess-Home.adoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="76">
@@ -273,7 +279,7 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/SampleImplementation/JavaFeatures.asciidoc">
+    <entry file="file://$PROJECT_DIR$/SampleImplementation/JavaFeatures.adoc">
       <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
         <state split_layout="SPLIT">
           <first_editor>
@@ -283,7 +289,61 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/DevelopmentProcess/DevMan.asciidoc">
+    <entry file="file://$PROJECT_DIR$/SampleImplementation/DataStructures.adoc">
+      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
+        <state split_layout="SPLIT">
+          <first_editor />
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/SampleImplementation/DesignPatterns.adoc">
+      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
+        <state split_layout="SPLIT">
+          <first_editor />
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/_Sidebar.asciidoc">
+      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
+        <state split_layout="SPLIT">
+          <first_editor />
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/Home.adoc">
+      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="152">
+            <caret line="8" column="12" selection-start-line="8" selection-start-column="12" selection-end-line="8" selection-end-column="12" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/SampleImplementation/A_Sampl-Impl-Home.adoc">
+      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="38">
+            <caret line="2" column="17" selection-start-line="2" selection-start-column="17" selection-end-line="2" selection-end-column="17" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/SampleImplementation/CleanCode.adoc">
+      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="115">
+            <caret line="7" selection-start-line="7" selection-end-line="7" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/DevelopmentProcess/DevMan.adoc">
       <provider editor-type-id="text-editor">
         <state relative-caret-position="38">
           <caret line="2" selection-start-line="2" selection-end-line="2" />
@@ -301,60 +361,6 @@
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="228">
             <caret line="12" lean-forward="true" selection-start-line="12" selection-end-line="12" />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/SampleImplementation/DataStructures.asciidoc">
-      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
-        <state split_layout="SPLIT">
-          <first_editor />
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/SampleImplementation/DesignPatterns.asciidoc">
-      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
-        <state split_layout="SPLIT">
-          <first_editor />
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/_Sidebar.asciidoc">
-      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
-        <state split_layout="SPLIT">
-          <first_editor />
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/Home.asciidoc">
-      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="152">
-            <caret line="8" column="12" lean-forward="true" selection-start-line="8" selection-start-column="12" selection-end-line="8" selection-end-column="12" />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/SampleImplementation/A_Sampl-Impl-Home.asciidoc">
-      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="38">
-            <caret line="2" column="17" selection-start-line="2" selection-start-column="17" selection-end-line="2" selection-end-column="17" />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/SampleImplementation/CleanCode.asciidoc">
-      <provider selected="true" editor-type-id="split-provider[text-editor;AsciiDocPreviewEditor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="115">
-            <caret line="7" selection-start-line="7" selection-end-line="7" />
           </first_editor>
           <second_editor />
         </state>
