@@ -2,12 +2,12 @@
 
 Information on how to contribute and collection of the know how aquired
 // either link to the subtopics
-//* <<./DevelopmentProcess/_DevProcess-_Sampl-Impl-Home.asciidoc#,Development Process>>
+//* <<./DevelopmentProcess/_DevProcess-A_Sampl-Impl-Home.asciidoc#,Development Process>>
 //* <<./DevelopmentProcess/DevEnv.asciidoc#,Implementation Samples>>
 
 // or include them directly
-include::DevelopmentProcess/_DevProcess-Home.asciidoc[]
-include::SampleImplementation/_Sampl-Impl-Home.asciidoc[]
+include::DevelopmentProcess/A_DevProcess-Home.asciidoc[]
+include::SampleImplementation/A_Sampl-Impl-Home.asciidoc[]
 
 ---
 
