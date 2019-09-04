@@ -9,3 +9,6 @@ Information on how to contribute and collection of the know how aquired
 include::./DevelopmentProcess/Home.asciidoc[]
 include::./SampleImplementation/Home.asciidoc[]
 
+---
+
+link:/https://stefanschade.github.io/StefanSchade/[Overview over my GitHub Sites]
