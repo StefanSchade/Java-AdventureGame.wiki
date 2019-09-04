@@ -1,63 +1,15 @@
-== Wellcome to the "Java Adventure"-Wiki
+= Java Adventure-Wiki
 
-=== Information for Developers
+== Developers
+The following
 
-* <<DevMan.adoc#section-1,Development Manaual>>
-* <<DevMan.adoc#top,Development Manaual>>
+* <<DevMan.adoc#,Development Manaual>>
 * <<SEU.adoc#,Software Develoment Environment>>
-* <<SEU.adoc#,Software Develoment Environment>>
-* <<DeveloperManual.adoc#section-a,Suggested Develompent Tools>>
 
-=== Information of Users
+== General Audience
 
-* <<DeveloperManual.adoc#section-a,Development Manaual>>
+* <<Clean.adoc#,CleanCode>>
 
-=== Information
-
-* <<DeveloperManual.adoc#section-a,Development Manaual>>
-
-
-
-* Help to get started can be find in the  <<DeveloperManual.adoc,Development Manaual>>.
-
-
-
-* bullet
-  - bullet
-  - bullet
-* bullet
-** bullet
-** bullet
-*** bullet
-*** bullet
-**** bullet
-**** bullet
-***** bullet
-***** bullet
-**** bullet
-*** bullet
-** bullet
-* bullet
-
-Wiki
-.developer manual
-.clean code war stories
-.github collaboration details
-.tbd
-
-Refer to <<document-b.adoc#section-b,Section B>> for more information.
-
-include::DevMan/DevMan.asciidoc[]
-
-.An example table
-[options="header,footer"]
-|=======================
-|Col 1|Col 2      |Col 3
-|1    |Item 1     |a
-|2    |Item 2     |b
-|3    |Item 3     |c
-|6    |Three items|d
-|=======================
 
 
 

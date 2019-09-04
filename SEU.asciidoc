@@ -1,0 +1,70 @@
+= Software Development Environment (SEU)
+
+todo: fill the blanks while seting up my 2nd laptop (create screenshots during the process)
+
+This document contains a list of useful development tools and collects information concerning their installation,
+configuration and use. It serves the double objective to keep notes on my installation for myself but also to enable
+novice developers to start contributing or using this repo. Of course the selection of tools is somewhat arbitrary,
+you are welcome to add your favourite toolchain, but keep in mind to be concise.
+
+== TOC
+
+//* abc [Development Manual](/DevMan/Main.md)
+
+
+.SEU Overview
+[options="header,footer"]
+|=======================
+|Type | Name of Tool | Version
+|JDK    |Oracle JDK | 11.0.4
+|IDE    |IntelliJ IDEA | 2019.1.2 (Com
+|VCS    |GIT  | 2.22.0.windows.1
+|=======================
+
+== Integrated Development Environment (IDE)
+
+=== IntelliJ
+
+I use JetBrain's IntelliJ Community Edition 2019.1.2 for Java Development.
+
+
+==== Installation
+
+===== Windows Installation of the tool
+
+===== Install Plugins
+
+==== Configuration
+
+===== Configure Global Libraries
+
+===== Configure a Project
+
+===== Java FX Configuration
+
+
+=== Eclipse
+
+Eclipse is another widely used IDE.
+
+todo: test installation of eclipse and describe
+
+==== Installation
+
+===== Windows Installation of the tool
+
+===== Install Plugins
+
+==== Configuration
+
+===== Configure Global Libraries
+
+===== Configure a Project
+
+===== Java FX Configuration
+
+
+
+
+
+==
