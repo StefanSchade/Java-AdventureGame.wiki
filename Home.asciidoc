@@ -1,9 +1,8 @@
 = Java Adventure-Wiki
 
-== Developers
-The following
+== Development Process
 
-* <<DevMan.adoc#,Development Manaual>>
+* <<./DevelopmentProcess/DevMan.asciidoc#,Development Manaual>>
 * <<SEU.adoc#,Software Develoment Environment>>
 
 == General Audience
