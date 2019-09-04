@@ -1,0 +1,46 @@
+== Clean Code Samples
+
+=== TOC
+
+* Clean Code Principles
+* Overview over Showcases
+* *Showcase 1:* Refactoring of File Parsers
+
+---
+=== Clean Code Principles
+
+==== Single Responsibility Principle
+
+
+This principle is traced back to a citation of "Uncle Bob". Object oriented design means that
+each class is dedicated to one purpose only.
+
+[quote, Robert C. Martin, Principles of Object Oriented Design]
+There should never be more than one reason for a class to change.
+
+==== Comments are lies
+
+...
+
+==== One method should not exceed 5 lines
+
+As this demand is very extreme and possibly a bit provocative, we try to limit the line length to
+as much code as can be displayed in an IDE without scrolling.
+
+---
+=== Overview over showcases
+
+.Showcases and relevant clean code principles
+[options="header,footer"]
+|=======================
+|Show Case | Principle 1 | Principle 2 | Principle 3 | Principle 4
+|1    |     |     |     |
+|2    |     |     |     |
+|3    |     |     |     |
+|4    |     |     |     |
+|5    |     |     |     |
+|=======================
+
+---
+=== Showcase 1
+[[showcase-1]]

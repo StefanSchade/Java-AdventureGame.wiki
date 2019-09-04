@@ -1,14 +1,11 @@
 = Java Adventure-Wiki
 
-== Development Process
+Information on how to contribute and collection of the know how aquired
+// either link to the subtopics
+//* <<./DevelopmentProcess/Home.asciidoc#,Development Process>>
+//* <<./DevelopmentProcess/DevEnv.asciidoc#,Implementation Samples>>
 
-* <<./DevelopmentProcess/DevMan.asciidoc#,Development Manaual>>
-* <<SEU.adoc#,Software Develoment Environment>>
-
-== General Audience
-
-* <<Clean.adoc#,CleanCode>>
-
-
-
+// or include them directly
+include::./DevelopmentProcess/Home.asciidoc[]
+include::./SampleImplementation/Home.asciidoc[]
 
