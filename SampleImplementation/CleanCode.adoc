@@ -1,46 +1,144 @@
-== Clean Code Samples
+include::./../headerinfo.adoc[]
+:sectnums:
+:sectlinks:
 
-=== TOC
-
-* Clean Code Principles
-* Overview over Showcases
-* *Showcase 1:* Refactoring of File Parsers
-
----
-=== Clean Code Principles
-
-==== Single Responsibility Principle
-
-
-This principle is traced back to a citation of "Uncle Bob". Object oriented design means that
-each class is dedicated to one purpose only.
+= Clean Code Samples from the Java-Adventure Project
 
 [quote, Robert C. Martin, Principles of Object Oriented Design]
 There should never be more than one reason for a class to change.
 
-==== Comments are lies
+toc::[]
 
-...
+== What is it about?
 
-==== One method should not exceed 5 lines
+Clean Code tries to establish principles that not only make your code work correctly, but
+make it more easily readable, understandable and maintainable. This accounts for the fact that way more money
+is spent maintaining software than to develop it initially.
 
-As this demand is very extreme and possibly a bit provocative, we try to limit the line length to
-as much code as can be displayed in an IDE without scrolling.
+Clean coding changes the way, code quality was traditionally percieved, e.g.:
+
+* a more *concise* implementation is superior
+* there should be lots of *comments*
+* deal with everything, that might go wrong to make your code more *robust*:
+** Analyse method arguments and deal with illegal input as far as possible
+** Catch any exception thrown by your code and try to recover from it
+* The developer should think about execution performance from the start
+
+These traditional tenants often resulted in code that procedural in nature and difficult to be maintained by anyone else
+but the initial developer.
+
+== Clean Code Principles
+
+There is no fixed set of rules, as a matter of fact there is quite a bit of
+https://www.maibornwolff.de/blog/warum-ich-solid-fuer-ueberbewertet-halte[oppositon] against many of the formulated
+principles.
+
+IMPORTANT: These principles are not recipies that can be followed blindly. To gain an in deph understanding of these
+principles however will improve your code quality even in situations where you actively decide to deviate from the
+principles.
+
+
+[[anchor-principles]]A list of principles without the claim of completeness:
+
+. *Clean Code*
+.. *Keep It Simple Stupid https://en.wikipedia.org/wiki/KISS_principle[(KISS)]:*
+.. *You Aren't Gonna Need It https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it[(YAGNI)]:*
+.. *Don't Repeat Yourself https://en.wikipedia.org/wiki/Don%27t_repeat_yourself[(DRY)]:*
+.. *https://en.wikipedia.org/wiki/Composition_over_inheritance[Favour Composition over Inheritance]:*
+.. *Favor readabe code over comments:*
+.. *Be consistent*
+. SOLID
+.. *Single Responsibility Principle (SER)*
+.. *Open/Closed Principle (OCP)*
+.. *Liskov Substitution Principle (LSP)*
+.. *Interface Segregation Principle (ISP)*
+.. *Dependency Inversion Principle (DIP)*
+. Other Suggestions & Demands
+.. https://www.youtube.com/watch?v=AeWbJ5LIFNg[Avoid nested statements (if/else - for  - switch) / NEVER 3 Tabs]
+.. https://www.youtube.com/watch?v=AeWbJ5LIFNg[method short enough to be diplayed in the IDE without any scrolling]
 
 ---
-=== Overview over showcases
+== Overview over showcases and mapping to the relevant <<anchor-principles, principles>>
 
 .Showcases and relevant clean code principles
 [options="header,footer"]
 |=======================
-|Show Case | Principle 1 | Principle 2 | Principle 3 | Principle 4
-|1    |     |     |     |
-|2    |     |     |     |
-|3    |     |     |     |
-|4    |     |     |     |
-|5    |     |     |     |
+|Show Case                              | 1a | 1b | 1c | 1d | 1e | 1f | 2a | 2b | 2c | 2d | 2e | 3a | 3b
+|<<Importing Locations (Part 1)>>       |    |    |    |    |    |    |YES |    |    |    |    |YES |YES
+|<<Importing Locations (Part 2)>>       |    |    |YES |NO  |    |    |    |    |    |    |    |    |
+|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
+|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
+|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
+|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
+|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
+|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
+|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
+|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
+|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
+|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
 |=======================
 
----
-=== Showcase 1
-[[showcase-1]]
+== Showcases
+
+=== Importing Locations (Part 1)
+
+
+==== Background
+
+It is a design decision to store the data representing the initial sate of the game in
+immutable objects. These have to have their initial state after construction since there
+can be no change of the state afterwards. This results in an overly complicated constructor.
+
+In my implementation the data is read from csv files that is part of the game's distribution.
+
+==== Status Quo
+
+|=======================
+|Sha:                               | bda7ee0
+|Path:                              | src/de/stefanschade/AdventureGame/framework/datamodel/
+|Files:                             | Rooms.java, Passages.java
+|=======================
+
+In the current state of the implementation these are two relevant entities:
+
+ * `Rooms` all locations, the player can occupy
+ * `Passages` all paths between the rooms the player can travel on
+
+There is additional structure hidden in inner classes.
+
+* `Rooms` is actually a `Map` of instances of the internel class `Room`.
+* `Passges` is actually a `Map` containing one `Map` for each room of origin, the later one contains all `Passages`
+containing one `Passage` object for each destination.
+
+
+[source,java]
+include::./sha_bda7ee0/Rooms_Constructor.java[]
+
+As can be seen in the code example the constructor clearely violates multiple of the clean code principles. The constructor of the Passage Object is even more complicated.
+
+* KISS: Use of inner classes
+* The request for a limited method length can not be fulfilled by method extraction, since there are to many local variables accessed all over the parsing procedure, e.g.
+** various flags controlling the parsing operation
+** the acctualy parsed elements
+** elements of the last parsed line have to be remembered since one entity is assembled over multiple lines (especially in the case of the `Passages` object.)
+
+* The Single Responsibility Principle is violated as the class not represents the player location, but also accesses a file and parses csv data.
+
+==== The Refactoring
+
+
+|=======================
+|Sha:                               | e3c814d235e410e2575d0df908d6bba811d48a45
+|Path:                              | src/de/stefanschade/AdventureGame/framework/datamodel/immutables
+|Files:                             | Rooms.java, Passages.java
+|=======================
+
+
+
+=== Importing Locations (Part 2)
+
+
+
+=== Refactoring
+
+

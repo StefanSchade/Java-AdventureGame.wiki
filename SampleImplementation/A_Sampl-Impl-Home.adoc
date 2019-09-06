@@ -1,4 +1,4 @@
-== Sample Implementations
+= Sample Implementations
 
 * <<CleanCode.asciidoc#,Clean Code Samples>>
 * <<JavaFeatures.asciidoc#,Java Features>>
