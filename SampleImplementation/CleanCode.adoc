@@ -56,26 +56,20 @@ principles.
 . Other Suggestions & Demands
 .. https://www.youtube.com/watch?v=AeWbJ5LIFNg[Avoid nested statements (if/else - for  - switch) / NEVER 3 Tabs]
 .. https://www.youtube.com/watch?v=AeWbJ5LIFNg[method short enough to be diplayed in the IDE without any scrolling]
+.. Avoid premature optimization
+.. Avoid very verbose logging
 
 ---
 == Overview over showcases and mapping to the relevant <<anchor-principles, principles>>
 
 .Showcases and relevant clean code principles
-[options="header,footer"]
+[options="header,footer"; cols="e,m,m,m,m,m,m,m,m,m,m,m,m,m,m"]
 |=======================
-|Show Case                              | 1a | 1b | 1c | 1d | 1e | 1f | 2a | 2b | 2c | 2d | 2e | 3a | 3b
-|<<Importing Locations (Part 1)>>       |    |    |    |    |    |    |YES |    |    |    |    |YES |YES
-|<<Importing Locations (Part 2)>>       |    |    |YES |NO  |    |    |    |    |    |    |    |    |
-|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
-|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
-|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
-|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
-|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
-|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
-|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
-|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
-|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
-|Refactor                               |    |    |    |    |    |    |    |    |    |    |    |    |
+|Show Case                              | 1a | 1b | 1c | 1d | 1e | 1f | 2a | 2b | 2c | 2d | 2e | 3a | 3b | 3c | 3d
+|<<Importing Locations (Part 1)>>       |    |    |    |    |    |    |YES |    |    |    |    |YES |YES | YES | YES
+|<<Importing Locations (Part 2)>>       |    |    |YES |NO  |    |    |    |    |    |    |    |    |    |    |
+|Entry                               |    |    |    |    |    |    |    |    |    |    |    |    |    |     |
+|Entry                               |    |    |    |    |    |    |    |    |    |    |    |    |    |     |
 |=======================
 
 == Showcases
@@ -93,6 +87,7 @@ In my implementation the data is read from csv files that is part of the game's 
 
 ==== Status Quo
 
+.Title
 |=======================
 |Sha:                               | bda7ee0
 |Path:                              | src/de/stefanschade/AdventureGame/framework/datamodel/
@@ -101,7 +96,7 @@ In my implementation the data is read from csv files that is part of the game's 
 
 In the current state of the implementation these are two relevant entities:
 
- * `Rooms` all locations, the player can occupy
+ * `Rooms` represents a collection of all the locations, the player can occupy
  * `Passages` all paths between the rooms the player can travel on
 
 There is additional structure hidden in inner classes.
@@ -114,7 +109,18 @@ containing one `Passage` object for each destination.
 [source,java]
 include::./sha_bda7ee0/Rooms_Constructor.java[]
 
-As can be seen in the code example the constructor clearely violates multiple of the clean code principles. The constructor of the Passage Object is even more complicated.
+As can be seen in the code example the constructor clearly violates multiple of the clean code principles. The constructor of the Passage Object is even more complicated.
+
+.Title
+[options="header,footer"; cols="e,a"]
+|=======================
+| Principle | Violation:
+| KISS & Readability | The act of hiding the dependencies  by introducing inner classes made the containing class more difficult to understand
+| Premature Optimization | The use of `StringBuffer` is motivated by possible performance benefits over the `String` class.
+| Verbose logging | The log statements clutter the code and reduce readability
+| Lengthy methods | The constructor is way to complicated and rather procedural in nature.  ddd
+|=======================
+
 
 * KISS: Use of inner classes
 * The request for a limited method length can not be fulfilled by method extraction, since there are to many local variables accessed all over the parsing procedure, e.g.
@@ -126,7 +132,7 @@ As can be seen in the code example the constructor clearely violates multiple of
 
 ==== The Refactoring
 
-
+.Title
 |=======================
 |Sha:                               | e3c814d235e410e2575d0df908d6bba811d48a45
 |Path:                              | src/de/stefanschade/AdventureGame/framework/datamodel/immutables

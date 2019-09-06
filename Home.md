@@ -12,7 +12,7 @@ This page is written in markdown. The linked documents are asciidoc.
 * [Asciidoc Cheatsheet](https://powerman.name/doc/asciidoc)
 * [Asciidoc und GitHub](https://gist.github.com/dcode/0cfbf2699a1fe9b46ff04c41721dda74)
 * [Why use Asciidoc?](https://asciidoctor.org/docs/asciidoc-vs-markdown/)
-
+* [Tables in Asciidoc](https://mrhaki.blogspot.com/2014/11/awesome-asciidoctor-styling-columns-and.html)
 
 ---
 
