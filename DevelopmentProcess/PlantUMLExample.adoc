@@ -1,27 +1,17 @@
-*This is an example how to reference  a plantuml diagram from asciidoc*
+*This is an example how to include a PlantUML diagram into asciidoc*
 
-these files can be generated https://www.planttext.com/[online]
+The PlantUML source can be transformed into SVG and PNG https://www.planttext.com/[online]
 
+Including the PlantUML-source directly works for the IntelliJ preview, but not on GitHub (rendering seems to be done by the browser, I tested on Chrome):
 
-ifndef::env-github[]
+plantuml::test.puml[width=300, height=200]
 
-This works in the IntelliJ Preview:
+PNG seems to be working in IntelliJ and on GitHub. This format can also be included into Markdown pages `![A Diagram](./test.png)`
 
-plantuml::test.puml[format=svg, alt="Class diagram", width=600, height=200]
+image::test.png[width=300, height=200]
 
-endif::[]
+SVG does render incorrectly in IntelliJ and not on GitHub
 
-ifndef::env-github[]
+image::test.svg[width=300, height=200]
 
-
-SVG This works in GitHub
-
-image::test.svg[format=svg,300, alt="Class diagram", width=300, height=200]
-
-or png
-
-image::test.png[format=svg,300, alt="Class diagram", width=300, height=200]
-
-
-endif::[]
-
+IMPORTANT: I recommend to use PNG, but please include the source as well.
