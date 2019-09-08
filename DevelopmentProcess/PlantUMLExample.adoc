@@ -1,5 +1,6 @@
 *This is an example how to reference  a plantuml diagram from asciidoc*
 
+these files can be generated https://www.planttext.com/[online]
 
 
 
@@ -12,6 +13,7 @@ plantuml::test.puml[format=svg, alt="Class diagram", width=600, height=200]
 endif::[]
 
 ifdef::env-github[]
+
 
 SVG This works in GitHub
 
