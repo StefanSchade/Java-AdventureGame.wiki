@@ -26,6 +26,6 @@ example for plantuml integration into markdown
 
 ![abc](./DevelopmentProcess/test.png)
 
-<img src="./Dev"
-     alt="Markdown Monster icon"
-     style="float: left; margin-right: 10px;" />
+
+![abc](./DevelopmentProcess/test.svg)
+
