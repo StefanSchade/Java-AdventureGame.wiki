@@ -47,8 +47,6 @@ Search for adequate keywords and select the offered plugin to install
 
 WARNING: Still testing seamless integration of plantuml diagrams
 
-//plantuml::test.puml[format=svg, alt="Class diagram", width=600, height=200]
-
 <<./PlantUMLExample.adoc#,Example for a Plant UML Reference>>
 
 . Install Pluggin *"Plant UML Integration"*

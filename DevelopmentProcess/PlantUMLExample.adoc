@@ -3,10 +3,9 @@
 these files can be generated https://www.planttext.com/[online]
 
 
-
 ifndef::env-github[]
 
-This works in the browser:
+This works in the IntelliJ Preview:
 
 plantuml::test.puml[format=svg, alt="Class diagram", width=600, height=200]
 
