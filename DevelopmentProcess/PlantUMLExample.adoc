@@ -1,0 +1,26 @@
+*This is an example how to reference  a plantuml diagram from asciidoc*
+
+
+
+
+ifndef::env-github[]
+
+This works in the browser:
+
+plantuml::test.puml[format=svg, alt="Class diagram", width=600, height=200]
+
+endif::[]
+
+ifdef::env-github[]
+
+SVG This works in GitHub
+
+image::test.svg[format=svg,300, alt="Class diagram", width=300, height=200]
+
+or png
+
+image::test.png[format=svg,300, alt="Class diagram", width=300, height=200]
+
+
+endif::[]
+

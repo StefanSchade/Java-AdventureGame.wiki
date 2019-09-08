@@ -23,6 +23,12 @@ Class diagrams, sequence diagrams etc. from descriptive code.
 * [Reference Guide (pdf)](https://deepu.js.org/svg-seq-diagram/Reference_Guide.pdf)
 * [Plain Text Diagrams in Asciidoc](https://asciidoctor.org/news/2014/02/18/plain-text-diagrams-in-asciidoctor/)
 
+**WARNING:** Currently, PlantUML is 
+[not supported on GitHub](https://github.community/t5/How-to-use-Git-and-GitHub/Support-UML-diagrams-in-markdown-with-plantuml-syntax/td-p/3844)
+, but 
+[GitLab supports it already](https://docs.gitlab.com/ee/administration/integration/plantuml.html) 
+ so you will have to generate another  format and include this into GitHub. The IntelliJ preview works.
+
 ---
 
 [Overview over my GitHub Repos](https://stefanschade.github.io/StefanSchade/)
