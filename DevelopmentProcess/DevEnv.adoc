@@ -45,19 +45,32 @@ Search for adequate keywords and select the offered plugin to install
 
 ====== PlantUML
 
-plantuml::./test.puml[]
+WARNING: Still testing seamless integration of plantuml diagrams
 
-//plantuml::classes.txt[format=svg, alt="Class diagram", width=300, height=200]
+plantuml::test.puml[format=svg, alt="Class diagram", width=600, height=200]
+
 
 . Install Pluggin *"Plant UML Integration"*
 .
 
 
 Add to the PATH on Windows 10
-Open the Start Search, type in “env”, and choose “Edit the system environment variables”:
-Click the “Environment Variables…” button.
-Under the “System Variables” section (the lower half), find the row with “Path” in the first column, and click edit.
+
+* Open the Start Search, type in “env”
+* and choose “Edit the system environment variables”
+* Click the “Environment Variables…” button.
+* Under the “System Variables” section (the lower half), find the row with “Path” in the first column
+* and click edit.
+
 The “Edit environment variable” UI will appear.
+
+Enter Variable `GRAPHVIZ_DOT` Value: `C:\Program Files (x86)\Graphviz2.38\bin\dot.exe` or equivalent
+PATH
+
+C:\Users\schades\AppData\Local\Programs\Git\cmd
+
+C:\Program Files (x86)\Graphviz2.38\bin\
+
 
 ==== Configuration
 

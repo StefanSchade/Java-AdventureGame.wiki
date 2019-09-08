@@ -1,7 +1,7 @@
 == Development Process
 
-* <<./DevelopmentProcess/DevMan.asciidoc#,Development Manaual>>
-* <<./DevelopmentProcess/DevEnv.asciidoc#,Develoment Tool Wiki>>
+* <<./DevMan.asciidoc#,Development Manaual>>
+* <<./DevEnv.asciidoc#,Develoment Tool Wiki>>
 
 
 
