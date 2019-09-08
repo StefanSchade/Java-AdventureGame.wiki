@@ -12,7 +12,7 @@ plantuml::test.puml[format=svg, alt="Class diagram", width=600, height=200]
 
 endif::[]
 
-ifdef::env-github[]
+ifndef::env-github[]
 
 
 SVG This works in GitHub
