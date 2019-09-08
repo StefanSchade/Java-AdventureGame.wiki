@@ -16,4 +16,13 @@ This page is written in markdown. The linked documents are asciidoc.
 
 ---
 
+PlantUML is an open source tool, which creates
+Class diagrams, sequence diagrams etc. from descriptive code. 
+
+* [PlantUML in a nutshell (Official Page)](http://plantuml.com/en/)
+* [Reference Guide (pdf)](https://deepu.js.org/svg-seq-diagram/Reference_Guide.pdf)
+* [Plain Text Diagrams in Asciidoc](https://asciidoctor.org/news/2014/02/18/plain-text-diagrams-in-asciidoctor/)
+
+---
+
 [Overview over my GitHub Repos](https://stefanschade.github.io/StefanSchade/)

@@ -1,16 +1,17 @@
+include::./../headerinfo.adoc[]
+:sectnums:
+:sectlinks:
+
 = Software Development Environment (SEU)
 
 todo: fill the blanks while seting up my 2nd laptop (create screenshots during the process)
+
+toc::[]
 
 This document contains a list of useful development tools and collects information concerning their installation,
 configuration and use. It serves the double objective to keep notes on my installation for myself but also to enable
 novice developers to start contributing or using this repo. Of course the selection of tools is somewhat arbitrary,
 you are welcome to add your favourite toolchain, but keep in mind to be concise.
-
-== TOC
-
-//* abc [Development Manual](/DevMan/Main.md)
-
 
 .SEU Overview
 [options="header,footer"]
@@ -27,12 +28,36 @@ you are welcome to add your favourite toolchain, but keep in mind to be concise.
 
 I use JetBrain's IntelliJ Community Edition 2019.1.2 for Java Development.
 
-
 ==== Installation
 
 ===== Windows Installation of the tool
 
 ===== Install Plugins
+
+Plugins can be installed directly from the UI under The menu entry
+
+. File
+. Settings
+. Pluggins
+. Marketplace
+
+Search for adequate keywords and select the offered plugin to install
+
+====== PlantUML
+
+plantuml::./test.puml[]
+
+//plantuml::classes.txt[format=svg, alt="Class diagram", width=300, height=200]
+
+. Install Pluggin *"Plant UML Integration"*
+.
+
+
+Add to the PATH on Windows 10
+Open the Start Search, type in “env”, and choose “Edit the system environment variables”:
+Click the “Environment Variables…” button.
+Under the “System Variables” section (the lower half), find the row with “Path” in the first column, and click edit.
+The “Edit environment variable” UI will appear.
 
 ==== Configuration
 
@@ -63,8 +88,68 @@ todo: test installation of eclipse and describe
 
 ===== Java FX Configuration
 
+== Version Control System (VCS)
+
+=== Git for Mac and Linux
+
+==== configuration
+
+https://github.com/git/git/tree/master/contrib/completion
+
+=== Git Bash for Windows
+
+
+==== configuration
+
+https://www.youtube.com/watch?v=J_Clau1bYco
+
+===== Windows
+
+Set Up Git:
+git config --global user.name "Your Name"
+git config --global user.email "youremail@domain.com"
+
+other commands
+git clone (url)
+git add (file names)
+git commit -m "(committed message)
+git push -u origin master
+git remote add origin master (url)
 
 
 
+===== profile
 
-==
+move
+
+<<./GITconfig/.bash_profile,bash profile>>
+
+
+`.bash_profile`
+
+[source,bash]
+source ~/.terminal-config/git-prompt.sh
+source ~/.terminal-config/git-completion.bash
+#
+# Define some colors for the terminal to use
+blue="\[\033[0;34m\]"
+gray="\[\033[38;5;246m\]"
+pink="\[\033[38;5;211m\]"
+reset="\[\033[0m\]"
+#
+export GIT_PS1_SHOWDIRTYSTATE=1
+export PS1="$blue\u$pink\$(__git_ps1)$gray \W
+$ $reset"
+
+
+
+==== handy commands
+
+
+
+.Title
+[options="header,footer"; cols="e,a"]
+|=======================
+|`start .` | open Windows Explorer in current directory
+| set colors | right click on tiny icon in the top left corner and select `Options`
+|=======================
